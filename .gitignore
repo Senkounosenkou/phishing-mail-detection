@@ -1,0 +1,21 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.eml
+*.log
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.gguf
+result.json
+results_map.json
+'@ | Set-Content -Encoding utf8 .gitignore
